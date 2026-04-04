@@ -1,4 +1,4 @@
-🏌️ Golf Charity Subscription Platform - Backend
+🏌️ Golf Charity Platform - Backend
 
 A scalable backend API built with Node.js, Express, PostgreSQL, and Prisma.
 This platform allows users to participate in number-based draws, win rewards, and contribute a percentage to charities .
